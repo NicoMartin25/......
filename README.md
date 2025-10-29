@@ -1,6 +1,3 @@
-Perfecto 🙌
-Tu notebook **“Tp n°3.ipynb”** es un **análisis interactivo de archivos CSV con predicciones** que usa `ipywidgets` en Jupyter Notebook.
-Te explico su funcionamiento paso a paso, y al final te dejo el `README_TP3.md` descargable.
 
 ---
 
@@ -233,4 +230,4 @@ Instituto Tecnológico Beltrán
 Materia: *Modelizado de Minería de Datos*
 ````
 
-¿Querés que te genere ahora el archivo `README_TP3.md` listo para descargar?
+
